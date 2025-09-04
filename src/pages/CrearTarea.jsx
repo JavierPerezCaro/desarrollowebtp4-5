@@ -3,20 +3,17 @@ import React from 'react';
 import { useForm } from 'react-hook-form';
 
 const CrearTarea = () => {
-  // Inicializar useForm
+  
   const { register, handleSubmit, formState: { errors }, reset } = useForm();
 
-  // Función para manejar el envío del formulario
+  
   const onSubmit = (data) => {
     console.log('Datos del formulario:', data);
     
-    // Aquí puedes agregar la lógica para guardar la tarea
-    // Por ejemplo, enviarla a una API o guardarla en el estado global
-    
-    // Resetear el formulario después del envío
+
     reset();
     
-    // Mostrar mensaje de éxito (opcional)
+   
     alert('Tarea creada exitosamente!');
   };
 
