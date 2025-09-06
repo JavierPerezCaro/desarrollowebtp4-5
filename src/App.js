@@ -8,9 +8,9 @@ import Navbar from './Components/Navbar';
 
 function App() {
   return (
-    <div>
-      <Navbar />
+    
       <div className="container mx-auto mt-8">
+        <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/tareas" element={<Tareas />} />
@@ -19,7 +19,7 @@ function App() {
           <Route path="/tarea/:id" element={<TareaDetallePage />} />
         </Routes>
       </div>
-    </div>
+    
   );
 }
 
